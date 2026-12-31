@@ -1,0 +1,5 @@
+row,setting,seconds_ratio,solved_node_ratio,gap_difference,unsolved_node_ratio,solved_count,reference_solved_count
+0,natural,1.0000,1.0000,0.0000,1.0000,10,10
+1,desc_favorite,1.0359,1.0103,-0.0051,1.0324,11,10
+2,asc_favorite,1.0167,0.9753,0.0905,1.0075,10,10
+3,breakpoints,1.1407,0.9582,1.5918,0.6625,10,10

@@ -1,0 +1,5 @@
+metric,cold_mean,warm_mean,shifted geometric mean ratio
+solved_seconds,64.7146,41.8786,0.7948
+solved_nodes,2517.8000,3232.4000,1.1613
+unsolved_gap,34.4929,33.7355,0.9679
+unsolved_nodes,7530.3333,10302.4667,1.3666

@@ -1,0 +1,13 @@
+{
+  "summary": {
+    "status": null,
+    "solved": false,
+    "runtime": 250.38179199490696,
+    "gap": null,
+    "objective": null,
+    "bound": null,
+    "nodes": null
+  },
+  "lower_bounds": [],
+  "upper_bounds": []
+}

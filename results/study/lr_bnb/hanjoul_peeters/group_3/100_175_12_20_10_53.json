@@ -1,0 +1,91 @@
+{
+  "times": {
+    "preprocessing": 7.21900723874569e-05,
+    "vns": 0.1614920519059524,
+    "root node handling": 0.07478979404550046,
+    "node selection": 5.385326221585274e-05,
+    "branching": 0.0008478676900267601,
+    "branch node setup": 0.0003845794126391411,
+    "lower_bound_computation": 0.2819180490914732,
+    "reduced cost fixing": 0.00031926599331200123,
+    "feasibility test": 9.288778528571129e-05,
+    "feasible solution derivation": 9.498011786490679e-05,
+    "bounds update and pruning": 0.00010015768930315971
+  },
+  "incumbent objective value": 2605.0,
+  "solved": true,
+  "node counts": {
+    "n_popped": 14,
+    "n_evaluated": 27,
+    "n_pruned": 13
+  },
+  "n_rcf": 64,
+  "start memory (MiB)": 55.098,
+  "peak memory (MiB)": 56.055,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 2465.846464259684,
+        "time": 0.23565
+      },
+      {
+        "value": 2469.096816184115,
+        "time": 0.25426
+      },
+      {
+        "value": 2490.1415837178774,
+        "time": 0.28437
+      },
+      {
+        "value": 2490.4219461758225,
+        "time": 0.31437
+      },
+      {
+        "value": 2519.024917950221,
+        "time": 0.34465
+      },
+      {
+        "value": 2542.9066872491735,
+        "time": 0.37464
+      },
+      {
+        "value": 2557.8297347726484,
+        "time": 0.4049
+      },
+      {
+        "value": 2559.9137825737375,
+        "time": 0.42362
+      },
+      {
+        "value": 2575.3173482708753,
+        "time": 0.44741
+      },
+      {
+        "value": 2580.394422574289,
+        "time": 0.4636
+      },
+      {
+        "value": 2580.412059471494,
+        "time": 0.47817
+      },
+      {
+        "value": 2580.845676370237,
+        "time": 0.49396
+      },
+      {
+        "value": 2595.8669143831567,
+        "time": 0.51169
+      },
+      {
+        "value": 2605.0,
+        "time": 0.52015
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 2605.0,
+        "time": 0.23635
+      }
+    ]
+  }
+}

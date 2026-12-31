@@ -1,0 +1,91 @@
+{
+  "times": {
+    "preprocessing": 8.780194912105799e-05,
+    "vns": 0.13731291401199996,
+    "root node handling": 0.0788833040278405,
+    "node selection": 4.9927039071917534e-05,
+    "branching": 0.0009011969668790698,
+    "branch node setup": 0.00041371723636984825,
+    "lower_bound_computation": 0.2543005747720599,
+    "reduced cost fixing": 0.00032167788594961166,
+    "feasibility test": 4.63840551674366e-05,
+    "feasible solution derivation": 9.706115815788507e-05,
+    "bounds update and pruning": 8.981290739029646e-05
+  },
+  "incumbent objective value": 3931.0,
+  "solved": true,
+  "node counts": {
+    "n_popped": 15,
+    "n_evaluated": 29,
+    "n_pruned": 14
+  },
+  "n_rcf": 53,
+  "start memory (MiB)": 55.031,
+  "peak memory (MiB)": 55.977,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 3535.6801430690625,
+        "time": 0.21566
+      },
+      {
+        "value": 3535.695931865358,
+        "time": 0.23525
+      },
+      {
+        "value": 3545.5441880991066,
+        "time": 0.25523
+      },
+      {
+        "value": 3574.875276154055,
+        "time": 0.28601
+      },
+      {
+        "value": 3592.004382551719,
+        "time": 0.30516
+      },
+      {
+        "value": 3608.9708471323147,
+        "time": 0.32369
+      },
+      {
+        "value": 3619.474792699503,
+        "time": 0.34379
+      },
+      {
+        "value": 3672.8009266723593,
+        "time": 0.36373
+      },
+      {
+        "value": 3698.625329496721,
+        "time": 0.38214
+      },
+      {
+        "value": 3765.241558351502,
+        "time": 0.4024
+      },
+      {
+        "value": 3802.039523430515,
+        "time": 0.42151
+      },
+      {
+        "value": 3845.2729096866346,
+        "time": 0.4521
+      },
+      {
+        "value": 3923.3504000578005,
+        "time": 0.47091
+      },
+      {
+        "value": 3924.136210772302,
+        "time": 0.4718
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 3931.0,
+        "time": 0.21628
+      }
+    ]
+  }
+}

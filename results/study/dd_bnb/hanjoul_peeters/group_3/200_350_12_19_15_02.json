@@ -1,0 +1,99 @@
+{
+  "times": {
+    "preprocessing": 3.971997648477554e-05,
+    "vns": 0.09745737095363438,
+    "root node handling": 0.0016298390692099929,
+    "node selection": 2.5139888748526573e-05,
+    "branching": 0.00016558787319809198,
+    "branch node setup": 0.0002742718206718564,
+    "lower_bound_computation": 0.007198636420071125,
+    "reduced cost fixing": 0.00023921695537865162,
+    "feasibility test": 1.026596873998642e-05,
+    "feasible solution derivation": 6.383319851011038e-05,
+    "bounds update and pruning": 5.882279947400093e-05
+  },
+  "incumbent objective value": 4358.0,
+  "solved": true,
+  "node counts": {
+    "n_popped": 19,
+    "n_evaluated": 37,
+    "n_pruned": 18
+  },
+  "n_rcf": 31,
+  "start memory (MiB)": 55.086,
+  "peak memory (MiB)": 55.762,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 3154.0,
+        "time": 0.09874
+      },
+      {
+        "value": 3164.0,
+        "time": 0.09962
+      },
+      {
+        "value": 3177.0,
+        "time": 0.10007
+      },
+      {
+        "value": 3184.0,
+        "time": 0.10126
+      },
+      {
+        "value": 3186.0,
+        "time": 0.10167
+      },
+      {
+        "value": 3258.0,
+        "time": 0.10212
+      },
+      {
+        "value": 3319.0,
+        "time": 0.10251
+      },
+      {
+        "value": 3482.0,
+        "time": 0.10305
+      },
+      {
+        "value": 3523.0,
+        "time": 0.10349
+      },
+      {
+        "value": 3524.0,
+        "time": 0.10441
+      },
+      {
+        "value": 3588.0,
+        "time": 0.10486
+      },
+      {
+        "value": 3598.0,
+        "time": 0.1053
+      },
+      {
+        "value": 3729.0,
+        "time": 0.10603
+      },
+      {
+        "value": 3829.0,
+        "time": 0.10644
+      },
+      {
+        "value": 4094.0,
+        "time": 0.10684
+      },
+      {
+        "value": 4358.0,
+        "time": 0.10716
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 4358.0,
+        "time": 0.09912
+      }
+    ]
+  }
+}

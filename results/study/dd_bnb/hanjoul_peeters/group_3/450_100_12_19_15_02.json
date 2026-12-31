@@ -1,0 +1,103 @@
+{
+  "times": {
+    "preprocessing": 3.646407276391983e-05,
+    "vns": 0.09533272299449891,
+    "root node handling": 0.001243073958903551,
+    "node selection": 2.5441055186092854e-05,
+    "branching": 0.00016582733951509,
+    "branch node setup": 0.00027382257394492626,
+    "lower_bound_computation": 0.0072270435048267245,
+    "reduced cost fixing": 0.00023548793978989124,
+    "feasibility test": 1.0203802958130836e-05,
+    "feasible solution derivation": 6.188091356307268e-05,
+    "bounds update and pruning": 6.222992669790983e-05
+  },
+  "incumbent objective value": 4108.0,
+  "solved": true,
+  "node counts": {
+    "n_popped": 19,
+    "n_evaluated": 37,
+    "n_pruned": 18
+  },
+  "n_rcf": 19,
+  "start memory (MiB)": 55.141,
+  "peak memory (MiB)": 55.848,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 1788.0,
+        "time": 0.09615
+      },
+      {
+        "value": 1823.0,
+        "time": 0.09744
+      },
+      {
+        "value": 1951.0,
+        "time": 0.09811
+      },
+      {
+        "value": 1953.0,
+        "time": 0.09901
+      },
+      {
+        "value": 1967.0,
+        "time": 0.09945
+      },
+      {
+        "value": 1981.0,
+        "time": 0.10004
+      },
+      {
+        "value": 2006.0,
+        "time": 0.10046
+      },
+      {
+        "value": 2012.0,
+        "time": 0.10126
+      },
+      {
+        "value": 2195.0,
+        "time": 0.10166
+      },
+      {
+        "value": 2209.0,
+        "time": 0.10205
+      },
+      {
+        "value": 2227.0,
+        "time": 0.10242
+      },
+      {
+        "value": 2628.0,
+        "time": 0.1028
+      },
+      {
+        "value": 2815.0,
+        "time": 0.10315
+      },
+      {
+        "value": 2825.0,
+        "time": 0.10357
+      },
+      {
+        "value": 3150.0,
+        "time": 0.10401
+      },
+      {
+        "value": 3413.0,
+        "time": 0.10439
+      },
+      {
+        "value": 4108.0,
+        "time": 0.10467
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 4108.0,
+        "time": 0.09661
+      }
+    ]
+  }
+}

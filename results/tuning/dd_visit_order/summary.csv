@@ -1,0 +1,5 @@
+variant,solved_count,sgm_seconds,sgm_nodes,fastest_wins,mean_seconds_rank,sgm_gap,sgm_unsolved_nodes,mean_gap_rank,best_gap_wins,sgm_gap_above_best,max_gap_above_best
+natural,10,11.4593,720.3564,4,1.9000,30.3885,3849.6682,1.6667,7,0.1125,0.6281
+desc_favorite,11,11.8712,727.8022,3,2.2000,30.3834,3974.5312,2.0000,6,0.1292,0.7496
+asc_favorite,10,11.6510,702.5578,3,2.0000,30.4791,3878.4898,2.3333,2,0.1986,0.5142
+breakpoints,10,13.0721,690.2532,0,3.9000,31.9803,2550.4714,4.0000,0,1.2416,2.5870

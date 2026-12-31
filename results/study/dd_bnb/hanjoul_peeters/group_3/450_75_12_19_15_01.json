@@ -1,0 +1,103 @@
+{
+  "times": {
+    "preprocessing": 4.085199907422066e-05,
+    "vns": 0.09526475099846721,
+    "root node handling": 0.0012021870352327824,
+    "node selection": 2.6635942049324512e-05,
+    "branching": 0.00017381180077791214,
+    "branch node setup": 0.000288215815089643,
+    "lower_bound_computation": 0.007558097247965634,
+    "reduced cost fixing": 0.00024655996821820736,
+    "feasibility test": 1.0755960829555988e-05,
+    "feasible solution derivation": 6.301619578152895e-05,
+    "bounds update and pruning": 6.145110819488764e-05
+  },
+  "incumbent objective value": 4083.0,
+  "solved": true,
+  "node counts": {
+    "n_popped": 20,
+    "n_evaluated": 39,
+    "n_pruned": 19
+  },
+  "n_rcf": 14,
+  "start memory (MiB)": 55.211,
+  "peak memory (MiB)": 55.941,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 1608.0,
+        "time": 0.09602
+      },
+      {
+        "value": 1652.0,
+        "time": 0.0973
+      },
+      {
+        "value": 1778.0,
+        "time": 0.09798
+      },
+      {
+        "value": 1786.0,
+        "time": 0.09889
+      },
+      {
+        "value": 1792.0,
+        "time": 0.09932
+      },
+      {
+        "value": 1805.0,
+        "time": 0.09978
+      },
+      {
+        "value": 1838.0,
+        "time": 0.10019
+      },
+      {
+        "value": 1849.0,
+        "time": 0.10099
+      },
+      {
+        "value": 1855.0,
+        "time": 0.10137
+      },
+      {
+        "value": 2071.0,
+        "time": 0.10177
+      },
+      {
+        "value": 2311.0,
+        "time": 0.10227
+      },
+      {
+        "value": 2506.0,
+        "time": 0.10272
+      },
+      {
+        "value": 2533.0,
+        "time": 0.10308
+      },
+      {
+        "value": 2745.0,
+        "time": 0.1038
+      },
+      {
+        "value": 2750.0,
+        "time": 0.1042
+      },
+      {
+        "value": 3163.0,
+        "time": 0.10462
+      },
+      {
+        "value": 4083.0,
+        "time": 0.10493
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 4083.0,
+        "time": 0.09651
+      }
+    ]
+  }
+}

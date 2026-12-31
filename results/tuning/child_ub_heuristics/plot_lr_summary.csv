@@ -1,0 +1,6 @@
+row,setting,seconds_ratio,solved_node_ratio,gap_difference,unsolved_node_ratio,solved_count,reference_solved_count
+0,none,1.0000,1.0000,0.0000,1.0000,9,9
+1,repair,1.0033,1.0000,-0.0046,0.9825,9,9
+2,descend,1.0184,1.0000,0.0552,0.9647,9,9
+3,vns_5,1.0902,1.0000,0.3719,0.9139,9,9
+4,vns_20,1.3609,1.0000,1.7642,0.7137,8,9

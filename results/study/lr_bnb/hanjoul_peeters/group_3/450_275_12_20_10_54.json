@@ -1,0 +1,91 @@
+{
+  "times": {
+    "preprocessing": 8.17290274426341e-05,
+    "vns": 0.12141807994339615,
+    "root node handling": 0.08254663203842938,
+    "node selection": 4.694168455898762e-05,
+    "branching": 0.0008732692804187536,
+    "branch node setup": 0.0004008380929008126,
+    "lower_bound_computation": 0.22127590992022306,
+    "reduced cost fixing": 0.0002905523870140314,
+    "feasibility test": 0.0001012597931548953,
+    "feasible solution derivation": 9.611179120838642e-05,
+    "bounds update and pruning": 9.125401265919209e-05
+  },
+  "incumbent objective value": 4283.0,
+  "solved": true,
+  "node counts": {
+    "n_popped": 14,
+    "n_evaluated": 27,
+    "n_pruned": 13
+  },
+  "n_rcf": 17,
+  "start memory (MiB)": 55.129,
+  "peak memory (MiB)": 56.035,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 3752.1759818063847,
+        "time": 0.20343
+      },
+      {
+        "value": 3753.983913995903,
+        "time": 0.2234
+      },
+      {
+        "value": 3768.8695922272723,
+        "time": 0.24204
+      },
+      {
+        "value": 3787.80001485087,
+        "time": 0.26085
+      },
+      {
+        "value": 3806.692683775269,
+        "time": 0.27877
+      },
+      {
+        "value": 3834.810573334128,
+        "time": 0.29659
+      },
+      {
+        "value": 3865.872470677974,
+        "time": 0.31501
+      },
+      {
+        "value": 3895.5636696603065,
+        "time": 0.33311
+      },
+      {
+        "value": 3960.7519454405287,
+        "time": 0.3514
+      },
+      {
+        "value": 4005.2769255004996,
+        "time": 0.37038
+      },
+      {
+        "value": 4053.1618628968454,
+        "time": 0.38795
+      },
+      {
+        "value": 4127.901436339088,
+        "time": 0.4054
+      },
+      {
+        "value": 4233.748417857182,
+        "time": 0.42324
+      },
+      {
+        "value": 4283.0,
+        "time": 0.42721
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 4283.0,
+        "time": 0.20404
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "times": {
+    "preprocessing": 0.00014528201427310705,
+    "vns": 0.27452206099405885,
+    "root node handling": 0.04156140307895839,
+    "node selection": 5.110981874167919e-06,
+    "branching": 5.183974280953407e-06
+  },
+  "incumbent objective value": 736.74,
+  "solved": true,
+  "node counts": {
+    "n_popped": 1,
+    "n_evaluated": 1,
+    "n_pruned": 0
+  },
+  "n_rcf": 70,
+  "start memory (MiB)": 55.18,
+  "peak memory (MiB)": 56.539,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 736.74,
+        "time": 0.31605
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 736.74,
+        "time": 0.31623
+      }
+    ]
+  }
+}

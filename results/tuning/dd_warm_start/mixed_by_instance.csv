@@ -1,0 +1,2 @@
+instance,n_facilities,n_customers,solved_by,solved_seconds,solved_nodes,unsolved_nodes,unsolved_gap
+u200x200_1,200,200,warm,591.104,60399,19543,5.0165

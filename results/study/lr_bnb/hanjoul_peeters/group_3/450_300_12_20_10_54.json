@@ -1,0 +1,91 @@
+{
+  "times": {
+    "preprocessing": 6.525497883558273e-05,
+    "vns": 0.11634414305444807,
+    "root node handling": 0.07544985599815845,
+    "node selection": 4.860118497163057e-05,
+    "branching": 0.0008771822322160006,
+    "branch node setup": 0.0003937056753784418,
+    "lower_bound_computation": 0.2106694959802553,
+    "reduced cost fixing": 0.000300779240205884,
+    "feasibility test": 8.999393321573734e-05,
+    "feasible solution derivation": 0.00010043801739811897,
+    "bounds update and pruning": 0.0001035487512126565
+  },
+  "incumbent objective value": 4308.0,
+  "solved": true,
+  "node counts": {
+    "n_popped": 14,
+    "n_evaluated": 27,
+    "n_pruned": 13
+  },
+  "n_rcf": 27,
+  "start memory (MiB)": 55.098,
+  "peak memory (MiB)": 56.02,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 3820.490274970903,
+        "time": 0.19125
+      },
+      {
+        "value": 3821.8636199357484,
+        "time": 0.20944
+      },
+      {
+        "value": 3835.6582098021795,
+        "time": 0.2261
+      },
+      {
+        "value": 3847.630476687078,
+        "time": 0.24289
+      },
+      {
+        "value": 3878.8220301184483,
+        "time": 0.26008
+      },
+      {
+        "value": 3904.9258717433486,
+        "time": 0.2772
+      },
+      {
+        "value": 3930.7202731770994,
+        "time": 0.29722
+      },
+      {
+        "value": 3950.167234802416,
+        "time": 0.31433
+      },
+      {
+        "value": 3981.7366143982335,
+        "time": 0.3316
+      },
+      {
+        "value": 4026.1271015742186,
+        "time": 0.35081
+      },
+      {
+        "value": 4114.227947450073,
+        "time": 0.36809
+      },
+      {
+        "value": 4220.005737801478,
+        "time": 0.38561
+      },
+      {
+        "value": 4296.004427744957,
+        "time": 0.40215
+      },
+      {
+        "value": 4308.0,
+        "time": 0.40443
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 4308.0,
+        "time": 0.19186
+      }
+    ]
+  }
+}

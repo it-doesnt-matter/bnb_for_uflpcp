@@ -1,0 +1,119 @@
+{
+  "times": {
+    "preprocessing": 3.6550918594002724e-05,
+    "vns": 0.09693848702590913,
+    "root node handling": 0.001429388066753745,
+    "node selection": 3.310095053166151e-05,
+    "branching": 0.00021671818103641272,
+    "branch node setup": 0.00035782589111477137,
+    "lower_bound_computation": 0.009143303730525076,
+    "reduced cost fixing": 0.000307544250972569,
+    "feasibility test": 1.3414071872830391e-05,
+    "feasible solution derivation": 7.777067366987467e-05,
+    "bounds update and pruning": 7.53011554479599e-05
+  },
+  "incumbent objective value": 4258.0,
+  "solved": true,
+  "node counts": {
+    "n_popped": 25,
+    "n_evaluated": 49,
+    "n_pruned": 24
+  },
+  "n_rcf": 30,
+  "start memory (MiB)": 55.098,
+  "peak memory (MiB)": 55.812,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 2743.0,
+        "time": 0.09802
+      },
+      {
+        "value": 2772.0,
+        "time": 0.09893
+      },
+      {
+        "value": 2817.0,
+        "time": 0.09941
+      },
+      {
+        "value": 2835.0,
+        "time": 0.10008
+      },
+      {
+        "value": 2853.0,
+        "time": 0.10062
+      },
+      {
+        "value": 2873.0,
+        "time": 0.10103
+      },
+      {
+        "value": 2945.0,
+        "time": 0.10148
+      },
+      {
+        "value": 2958.0,
+        "time": 0.10236
+      },
+      {
+        "value": 3025.0,
+        "time": 0.1029
+      },
+      {
+        "value": 3119.0,
+        "time": 0.10341
+      },
+      {
+        "value": 3294.0,
+        "time": 0.10426
+      },
+      {
+        "value": 3306.0,
+        "time": 0.10472
+      },
+      {
+        "value": 3312.0,
+        "time": 0.10557
+      },
+      {
+        "value": 3355.0,
+        "time": 0.10594
+      },
+      {
+        "value": 3362.0,
+        "time": 0.10629
+      },
+      {
+        "value": 3398.0,
+        "time": 0.10694
+      },
+      {
+        "value": 3550.0,
+        "time": 0.10736
+      },
+      {
+        "value": 3769.0,
+        "time": 0.10772
+      },
+      {
+        "value": 3982.0,
+        "time": 0.10805
+      },
+      {
+        "value": 4082.0,
+        "time": 0.10838
+      },
+      {
+        "value": 4258.0,
+        "time": 0.10862
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 4258.0,
+        "time": 0.0984
+      }
+    ]
+  }
+}

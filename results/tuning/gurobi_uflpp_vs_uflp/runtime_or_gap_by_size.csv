@@ -1,0 +1,13 @@
+problem_type,size,kind,value
+UFLPP,50,runtime,1.9027
+UFLPP,100,runtime,158.0541
+UFLPP,300,gap,38.2557
+UFLPP,500,gap,57.0881
+UFLPP,700,none,
+UFLPP,1000,none,
+UFLP,50,runtime,0.1436
+UFLP,100,runtime,0.2173
+UFLP,300,runtime,1.9017
+UFLP,500,runtime,7.0697
+UFLP,700,runtime,16.1556
+UFLP,1000,runtime,44.5303

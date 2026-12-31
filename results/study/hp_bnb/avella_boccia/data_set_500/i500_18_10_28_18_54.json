@@ -1,0 +1,40 @@
+{
+  "times": {
+    "preprocessing": 2.3606043720210437,
+    "greedy interchange": 0.1226138939964585,
+    "stingy interchange": 0.1567180329875555,
+    "root node handling": 4.128287867002655,
+    "node selection": 0.00907048411318101,
+    "branching": 0.32132086402270943,
+    "branch node setup": 0.046334852901054546,
+    "local cost update": 0.4621386888320558,
+    "lower bound update": 0.0014513831702060997,
+    "lower_bound_computation": 3592.278525399015,
+    "feasibility test": 0.24712370309862308,
+    "feasible solution derivation": 0.13798322796355933,
+    "incumbent update and pruning": 0.0017597478872630745
+  },
+  "incumbent objective value": 30215.361476,
+  "solved": false,
+  "node counts": {
+    "n_popped": 549,
+    "n_evaluated": 548,
+    "n_pruned": 63
+  },
+  "start memory (MiB)": 64.008,
+  "peak memory (MiB)": 1267.207,
+  "bounds": {
+    "lower_bounds": [
+      {
+        "value": 11640.895208999998,
+        "time": 6.7682
+      }
+    ],
+    "upper_bounds": [
+      {
+        "value": 30215.361476,
+        "time": 6.76822
+      }
+    ]
+  }
+}

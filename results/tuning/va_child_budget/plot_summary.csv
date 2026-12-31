@@ -1,0 +1,6 @@
+row,setting,seconds_ratio,solved_node_ratio,gap_difference,unsolved_node_ratio,solved_count,reference_solved_count
+0,25,1.4776,5.7821,3.0735,5.6977,8,9
+1,50,0.9022,2.1482,1.0710,3.2638,9,9
+2,100,0.9486,1.4611,1.1002,1.8103,9,9
+3,200,1.0000,1.0000,0.0000,1.0000,9,9
+4,300,1.1531,0.8888,0.9496,0.7094,8,9

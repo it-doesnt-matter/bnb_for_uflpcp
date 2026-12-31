@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "status": 2,
+    "solved": true,
+    "runtime": 0.22037196694873273,
+    "gap": 0.0,
+    "objective": 2742.22,
+    "bound": 2742.22,
+    "nodes": 1
+  },
+  "lower_bounds": [
+    {
+      "value": 0.0,
+      "time": 0.2173658647807315
+    },
+    {
+      "value": 2742.22,
+      "time": 0.2185558119090274
+    }
+  ],
+  "upper_bounds": [
+    {
+      "value": 2742.22,
+      "time": 0.03679001715499908
+    }
+  ]
+}

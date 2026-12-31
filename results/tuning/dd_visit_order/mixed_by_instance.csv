@@ -1,0 +1,5 @@
+instance,n_facilities,n_customers,variant,solved,seconds,nodes,gap
+u200x200_1,200,200,desc_favorite,1,581.256,58175,0.0001
+u200x200_1,200,200,asc_favorite,0,600.094,47989,1.8638
+u200x200_1,200,200,natural,0,600.078,41723,2.6413
+u200x200_1,200,200,breakpoints,0,600.046,15341,6.3140

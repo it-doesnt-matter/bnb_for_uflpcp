@@ -1,0 +1,10 @@
+/*
+
+!/.gitignore
+!/README.md
+!/src/
+!/instances/
+!/results/
+
+__pycache__/
+/results/tuning/compare_lr_solvers/raw_log_cls_11_23_16_33.csv
