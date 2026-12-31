@@ -111,7 +111,7 @@ Some terms of the thesis have a different name in the code:
 | step parameter $\beta$ in the volume algorithm           | `f_init`, `current_f`            |
 | budget $v_i$                                             | `claims`                         |
 | breakpoint $\hat{c}_{ij}$                                | `effective_costs`                |
-| offer $(v_i - \hat{c}_{ij})^+$                           | `charges`                        |
+| offer ${(v_i - \hat{c}_{ij})^+}$                         | `charges`                        |
 | slack $s_j$                                              | `slacks`, `open_lift`            |
 | sweep                                                    | wave (`wave_moved`)              |
 | preference list of a customer at a node                  | window (`window_facilities`)     |
